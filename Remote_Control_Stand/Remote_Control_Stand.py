@@ -1,16 +1,17 @@
 # Remote Control Stand
 #
-# I want my remotes on the living room table standing up in a stand,
-# to make them easy to grab and making them take less space.
+# I wanted my remotes on the living room table to stand upright in a
+# holder, making them easier to grab while taking up less space.
 #
-# The design try to match a nice holder I printed for LED candles,
-# designed by someone else, and to my own designed Nasal Spray Holder
+# The design is intended to match a nice LED candle holder I printed,
+# designed by someone else, as well as my own Nasal Spray Holder.
 #
 #   https://makerworld.com/en/models/871071-tealight-holder-with-stand
 #   https://makerworld.com/en/models/3764934-nasal-spray-holder
 #
-# This model likely doesn't require that much infill, but using 5%
-# rectliniar to give the top layer support and avoid it feel hollow.
+# This model probably doesn't need much infill. However, I used 5%
+# rectilinear to provide some support for the top layers and prevent
+# the holder from feeling too hollow.
 #
 # Author  : Kent Boortz
 # License : Public Domain
@@ -22,7 +23,6 @@
 # pylint: disable=unused-wildcard-import
 # pylint: disable=wildcard-import
 
-import sys
 import os.path
 from math import pi
 from pathlib import Path
@@ -96,7 +96,6 @@ divider_face  = Sketch() + \
 divider       = extrude(divider_face, amount=stand_depth - stand_edge)
 
 model        += Pos(Z=bottom_thickness) * divider
-#show(model); import sys; sys.exit(0)
 
 e             = model.edges().filter_by(Axis.Z)
 model         = fillet(e, radius=divider_fillet)
