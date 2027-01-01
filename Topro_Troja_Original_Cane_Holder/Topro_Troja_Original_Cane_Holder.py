@@ -52,7 +52,7 @@ from os.path import join
 from pathlib import Path
 
 from build123d import *
-from ocp_vscode import *
+from ocp_viewer import show
 
 
 # ======================================================================
